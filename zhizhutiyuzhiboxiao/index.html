@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜘蛛体育直播小狐狸直播间_体育赛事在线直播_小狐狸直播间高清观看</title>
+<meta name="description" content="蜘蛛体育直播小狐狸直播间，提供足球、篮球、电竞等热门体育赛事在线高清直播，多路信号稳定流畅，小狐狸直播间带来专业解说与实时数据互动体验。">
+<meta name="keywords" content="蜘蛛体育直播,小狐狸直播间,体育直播,在线体育赛事,高清直播">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0d3b82;
+  --brand-light:#e8f1ff;
+  --accent:#f2660a;
+  --accent-light:#fff1e6;
+  --ink:#16202e;
+  --ink-soft:#4a5568;
+  --line:#dde5f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(22,32,46,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#5aa0ff);
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(31,111,235,.32);
+}
+.nav-links{display:flex;align-items:center;gap:.35rem}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  font-weight:500;transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none}
+.nav-links a.cta{
+  background:var(--brand);color:#fff;font-weight:600;
+  box-shadow:0 4px 12px rgba(31,111,235,.28);
+}
+.nav-links a.cta:hover{background:var(--brand-dark);color:#fff}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:9px;
+  width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;
+  flex-direction:column;gap:4px;
+}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.menu-toggle.active span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle.active span:nth-child(2){opacity:0}
+.menu-toggle.active span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(242,102,10,.16),transparent 46%),
+    radial-gradient(circle at 12% 82%,rgba(31,111,235,.18),transparent 48%),
+    linear-gradient(160deg,#0c1b33 0%,#123160 58%,#0e2547 100%);
+  color:#fff;padding:4.5rem 0 4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:56px 56px;pointer-events:none;
+  mask-image:radial-gradient(circle at 50% 40%,#000,transparent 78%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  padding:.34rem .9rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;
+  color:#cfe0ff;margin-bottom:1.1rem;
+}
+.hero-badge .dot{width:8px;height:8px;border-radius:50%;background:#33d17a;box-shadow:0 0 0 4px rgba(51,209,122,.22)}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.75rem);line-height:1.3;font-weight:800;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:#ffb27a}
+.hero p.lead{margin-top:1.1rem;font-size:1.02rem;color:#c3d4ee;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.5rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(242,102,10,.32)}
+.btn-primary:hover{background:#d85a05;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats .num{font-size:1.5rem;font-weight:800;color:#ffb27a;line-height:1.2}
+.hero-stats .lbl{font-size:.8rem;color:#a9bdd9}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:0 26px 60px rgba(0,0,0,.42);border:1px solid rgba(255,255,255,.16)}
+.live-tag{
+  position:absolute;top:14px;left:14px;z-index:3;
+  background:rgba(220,30,50,.94);color:#fff;font-size:.76rem;font-weight:700;
+  padding:.28rem .75rem;border-radius:7px;display:flex;align-items:center;gap:.4rem;
+  letter-spacing:.5px;
+}
+.live-tag i{width:7px;height:7px;background:#fff;border-radius:50%;animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+
+/* ===== 通用 section ===== */
+.section{padding:4rem 0}
+.section-head{max-width:760px;margin-bottom:2.4rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.4vw,1.95rem);font-weight:800;color:var(--brand-dark);letter-spacing:-.3px}
+.section-head p{margin-top:.7rem;color:var(--ink-soft);font-size:.98rem}
+
+/* ===== 关于直播 ===== */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.about-text p{color:var(--ink-soft);margin-bottom:1rem}
+.about-text strong{color:var(--brand-dark)}
+.about-img{position:relative}
+.about-img img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-img .float-card{
+  position:absolute;right:-14px;bottom:-18px;
+  background:var(--card);border-radius:12px;padding:.9rem 1.15rem;
+  box-shadow:0 14px 34px rgba(22,32,46,.16);border:1px solid var(--line);
+  display:flex;align-items:center;gap:.7rem;
+}
+.float-card .ic{width:38px;height:38px;border-radius:10px;background:var(--accent-light);color:var(--accent);display:grid;place-items:center;font-size:1.1rem}
+.float-card b{display:block;font-size:1rem;color:var(--brand-dark)}
+.float-card span{font-size:.76rem;color:var(--ink-soft)}
+
+/* ===== 赛事卡片 ===== */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(22,32,46,.04);
+  transition:transform .26s,box-shadow .26s,border-color .26s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 18px 40px rgba(22,32,46,.14);border-color:#bcd4f5}
+.card-img{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dfe8f5}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:10px;left:10px;background:rgba(13,59,130,.9);color:#fff;
+  font-size:.72rem;font-weight:600;padding:.22rem .62rem;border-radius:6px;letter-spacing:.4px;
+}
+.card-tag.hot{background:rgba(220,30,50,.92)}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;font-weight:700;color:var(--brand-dark);margin-bottom:.1rem;line-height:1.5}
+.card-meta{font-size:.78rem;color:var(--brand);font-weight:600;margin-bottom:.6rem;letter-spacing:.3px}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;padding-top:.85rem;border-top:1px dashed var(--line)}
+.card-foot .time{font-size:.8rem;color:var(--ink-soft)}
+.actions{display:flex;gap:.4rem}
+.icon-btn{
+  background:var(--bg);border:1px solid var(--line);border-radius:8px;
+  min-width:40px;height:34px;padding:0 .55rem;cursor:pointer;font-family:inherit;
+  font-size:.8rem;color:var(--ink-soft);display:inline-flex;align-items:center;justify-content:center;gap:.28rem;
+  transition:.2s;
+}
+.icon-btn:hover{border-color:#bcd4f5;color:var(--brand);background:var(--brand-light)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.icon-btn.active{background:var(--brand-light);color:var(--brand);border-color:#9cc2f2;font-weight:700}
+.icon-btn.liked{background:#ffe9ef;color:#d81f45;border-color:#f6b8c8}
+
+/* ===== 筛选标签 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.86rem;cursor:pointer;font-family:inherit;
+  color:var(--ink-soft);transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:#bcd4f5;color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;box-shadow:0 4px 12px rgba(31,111,235,.28)}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* ===== 直播间特色 ===== */
+.features{background:linear-gradient(180deg,#eef4fc 0%,#f5f8fd 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.feat{
+  background:var(--card);border-radius:var(--radius);padding:1.6rem 1.35rem;
+  border:1px solid var(--line);transition:.26s;
+}
+.feat:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd4f5}
+.feat .ic{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.25rem;margin-bottom:.95rem;
+}
+.feat h3{font-size:1.02rem;font-weight:700;color:var(--brand-dark);margin-bottom:.4rem}
+.feat p{font-size:.87rem;color:var(--ink-soft)}
+
+/* ===== 数据对比/技术 ===== */
+.duo{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.duo img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.duo h2{font-size:clamp(1.35rem,2.3vw,1.85rem);font-weight:800;color:var(--brand-dark);margin-bottom:.9rem;letter-spacing:-.3px}
+.duo p{color:var(--ink-soft);margin-bottom:.9rem}
+.duo-list{margin-top:1.2rem}
+.duo-list li{
+  display:flex;gap:.7rem;padding:.62rem 0;border-bottom:1px dashed var(--line);
+  font-size:.92rem;color:var(--ink-soft);
+}
+.duo-list li:last-child{border:none}
+.duo-list .ck{color:var(--accent);font-weight:800;flex:0 0 auto}
+
+/* ===== FAQ ===== */
+.faq{max-width:820px;margin:0 auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.85rem;overflow:hidden;transition:.2s}
+.faq-item:hover{border-color:#bcd4f5}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:1.05rem 1.3rem;font-size:.99rem;font-weight:600;color:var(--brand-dark);
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .plus{font-size:1.2rem;color:var(--brand);transition:transform .28s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-soft);font-size:.92rem}
+.faq-a div{padding:0 1.3rem 1.15rem}
+
+/* ===== 评论 ===== */
+.comments{max-width:820px;margin:0 auto}
+.comment-card{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:1.05rem 1.2rem;margin-bottom:.85rem;display:flex;gap:.9rem;transition:.2s;
+}
+.comment-card:hover{border-color:#bcd4f5;box-shadow:0 4px 14px rgba(22,32,46,.05)}
+.avatar{
+  width:42px;height:42px;border-radius:50%;flex:0 0 auto;
+  display:grid;place-items:center;color:#fff;font-weight:700;font-size:.95rem;
+}
+.avatar.a1{background:linear-gradient(135deg,#1f6feb,#5aa0ff)}
+.avatar.a2{background:linear-gradient(135deg,#f2660a,#ffa257)}
+.avatar.a3{background:linear-gradient(135deg,#0f9d76,#4cd3a8)}
+.c-body{flex:1}
+.c-head{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-bottom:.2rem}
+.c-head b{font-size:.92rem;color:var(--ink)}
+.c-head time{font-size:.76rem;color:#8a97a8}
+.c-body p{font-size:.9rem;color:var(--ink-soft)}
+.c-foot{display:flex;gap:.5rem;margin-top:.65rem}
+.mini-btn{
+  background:none;border:none;font-family:inherit;font-size:.79rem;color:#8a97a8;
+  cursor:pointer;padding:.15rem .35rem;border-radius:6px;transition:.2s;
+}
+.mini-btn:hover{color:var(--brand);background:var(--brand-light)}
+.mini-btn.on{color:var(--brand);font-weight:700}
+.comment-more{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.comment-more.show{max-height:640px}
+.more-toggle{
+  display:block;margin:0 auto;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:.55rem 1.6rem;font-family:inherit;font-size:.88rem;
+  font-weight:600;color:var(--brand);cursor:pointer;transition:.2s;
+}
+.more-toggle:hover{background:var(--brand-light);border-color:#bcd4f5}
+
+/* ===== CTA ===== */
+.cta-band{
+  background:linear-gradient(135deg,#0d3b82,#1f6feb 60%,#3f86f0);
+  border-radius:22px;padding:3rem 2.5rem;color:#fff;text-align:center;
+  position:relative;overflow:hidden;
+}
+.cta-band::before{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:rgba(255,255,255,.08);top:-140px;right:-90px;
+}
+.cta-band h2{font-size:clamp(1.35rem,2.4vw,1.9rem);font-weight:800;position:relative;z-index:2}
+.cta-band p{color:#d3e2fb;margin:.8rem auto 1.7rem;max-width:36rem;font-size:.96rem;position:relative;z-index:2}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;position:relative;z-index:2}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#0c1b33;color:#a9bdd9;padding:3.2rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2.2rem;margin-bottom:2.4rem}
+.foot-brand .logo{color:#fff;margin-bottom:.9rem}
+.foot-brand p{font-size:.87rem;color:#8fa5c4;max-width:20rem}
+.foot-col h3{font-size:.92rem;color:#fff;font-weight:700;margin-bottom:.9rem;letter-spacing:.4px}
+.foot-col li{margin-bottom:.5rem}
+.foot-col a{font-size:.86rem;color:#8fa5c4;transition:.2s}
+.foot-col a:hover{color:#ffb27a}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding-top:1.3rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+  font-size:.8rem;color:#7f93b0;
+}
+.foot-bottom a{color:#7f93b0}
+.foot-bottom a:hover{color:#ffb27a}
+
+/* ===== 回到顶部 ===== */
+.to-top{
+  position:fixed;right:20px;bottom:24px;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(31,111,235,.4);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:.3s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#16202e;color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.88rem;opacity:0;visibility:hidden;transition:.3s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2.2rem}
+  .hero-visual{max-width:560px}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .feat-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .duo,.about-grid{grid-template-columns:1fr;gap:2rem}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;flex-direction:column;align-items:stretch;
+    padding:.6rem 4vw 1rem;gap:.25rem;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(22,32,46,.1);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem}
+  .nav-links a.cta{text-align:center;margin-top:.3rem}
+  .menu-toggle{display:flex}
+  .hero{padding:3rem 0 2.6rem}
+  .hero-stats{gap:1.4rem}
+  .section{padding:3rem 0}
+  .cards{grid-template-columns:1fr}
+  .feat-grid{grid-template-columns:1fr}
+  .cta-band{padding:2.2rem 1.4rem;border-radius:16px}
+  .about-img .float-card{right:6px;bottom:-14px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.6rem}
+  .to-top{right:14px;bottom:16px;width:42px;height:42px}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.55rem}
+  .hero-stats .num{font-size:1.25rem}
+  .card-body{padding:1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .comment-card{padding:.9rem}
+  .avatar{width:36px;height:36px;font-size:.85rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="蜘蛛体育直播小狐狸直播间首页">
+      <span class="logo-mark" aria-hidden="true">狐</span>
+      蜘蛛体育直播小狐狸直播间
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于直播</a></li>
+        <li><a href="#matches">热门赛事</a></li>
+        <li><a href="#features">直播间特色</a></li>
+        <li><a href="#tech">直播技术</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#reviews">观众点评</a></li>
+        <li><a class="cta" href="#join">进入直播间</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge"><span class="dot" aria-hidden="true"></span>小狐狸直播间 · 高清信号在线</span>
+        <h1 id="hero-title">蜘蛛体育直播小狐狸直播间，<em>让每一场赛事都近在眼前</em></h1>
+        <p class="lead">蜘蛛体育直播小狐狸直播间专注足球、篮球、网球与电竞赛事在线转播，多路信号自动切换，专业解说同步跟进，实时数据与弹幕互动让观赛不再只是看比分。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#matches">查看今日赛事</a>
+          <a class="btn btn-ghost" href="#about">了解直播特色</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="num">2600+</div><div class="lbl">年度转播场次</div></div>
+          <div><div class="num">18路</div><div class="lbl">赛事信号源</div></div>
+          <div><div class="num">99.2%</div><div class="lbl">直播稳定率</div></div>
+          <div><div class="num">4K</div><div class="lbl">高清画质支持</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <span class="live-tag"><i aria-hidden="true"></i>正在直播</span>
+        <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=900&q=80" alt="蜘蛛体育直播小狐狸直播间赛事演播画面" width="900" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于直播 -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="section-head" style="margin-bottom:1.2rem">
+            <span class="kicker">About The Channel</span>
+            <h2 id="about-title">关于蜘蛛体育直播小狐狸直播间</h2>
+          </div>
+          <p>蜘蛛体育直播小狐狸直播间是一档以赛事转播为核心的体育直播内容频道。频道围绕足球、篮球、网球、羽毛球与电竞项目，建立从赛前预告、实时转播到赛后复盘的完整链条，让观众在一个入口内完成全部观赛动作。</p>
+          <p><strong>小狐狸直播间</strong>的名字来自频道早期的应援形象——一只反应灵敏的狐狸。它代表对赛场节奏的敏锐捕捉，也代表频道对信号稳定性与画面清晰度的长期投入。</p>
+          <p>频道采用多路信号并行采集方案，主备线路之间可在数秒内完成切换；解说团队覆盖不同项目，既有赛事数据背景的分析型解说，也有熟悉球队脉络的现场型解说。观众可以根据喜好自行选择声音轨道。</p>
+          <p>在内容编排上，蜘蛛体育直播小狐狸直播间坚持“不缺席关键场次”的原则，对联赛焦点战、杯赛淘汰轮与季后赛阶段进行重点排期，同时保留足够的窗口给新兴项目和青年赛事。</p>
+        </div>
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80" alt="体育赛事现场看台与球场灯光环境" width="800" height="560" loading="lazy">
+          <div class="float-card">
+            <div class="ic" aria-hidden="true">◉</div>
+            <div><b>全天候排班</b><span>早场至深夜不间断</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热门赛事 -->
+  <section class="section" id="matches" aria-labelledby="matches-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Live Schedule</span>
+        <h2 id="matches-title">近期直播赛事推荐</h2>
+        <p>下列场次由蜘蛛体育直播小狐狸直播间排期整理，涵盖联赛焦点战、杯赛与电竞对决。点击标签可筛选你关心的项目，收藏后即可在开赛前收到提醒。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="赛事项目筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="football">足球</button>
+        <button class="chip" data-filter="basketball">篮球</button>
+        <button class="chip" data-filter="tennis">网球</button>
+        <button class="chip" data-filter="esports">电竞</button>
+      </div>
+      <div class="cards" id="matchCards">
+
+        <article class="card" data-cat="football">
+          <div class="card-img">
+            <span class="card-tag hot">焦点战</span>
+            <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=700&q=80" alt="足球联赛焦点战的球场草皮与看台" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-meta">足球 · 城市联赛</div>
+            <h3>城市联赛第八轮：北岸联 vs 江畔竞技</h3>
+            <p>两支进攻风格鲜明的球队正面相遇。小狐狸直播间将提供双路解说，赛前半小时开启战术板预热节目。</p>
+            <div class="card-foot">
+              <span class="time">12月3日 19:35</span>
+              <div class="actions">
+                <button class="icon-btn js-like" aria-label="点赞这场赛事">♥ <span class="cnt">128</span></button>
+                <button class="icon-btn js-fav" aria-label="收藏这场赛事">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basketball">
+          <div class="card-img">
+            <span class="card-tag">季后赛</span>
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=80" alt="篮球季后赛比赛中的球场与篮架" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-meta">篮球 · 职业联赛季后赛</div>
+            <h3>季后赛半决赛：海港猛虎 vs 山城闪电</h3>
+            <p>系列赛战成 2 比 2，本场为关键第五战。直播间同步呈现回合命中率与阵容轮换数据。</p>
+            <div class="card-foot">
+              <span class="time">12月3日 20:00</span>
+              <div class="actions">
+                <button class="icon-btn js-like" aria-label="点赞这场赛事">♥ <span class="cnt">204</span></button>
+                <button class="icon-btn js-fav" aria-label="收藏这场赛事">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tennis">
+          <div class="card-img">
+            <span class="card-tag">巡回赛</span>
+            <img src="https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?auto=format&fit=crop&w=700&q=80" alt="网球巡回赛红土场地的球网与边线" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-meta">网球 · 硬地巡回赛</div>
+            <h3>硬地巡回赛四分之一决赛</h3>
+            <p>发球局得分率成为本场胜负手。小狐狸直播间在局间提供一发成功率与破发点转化率图示。</p>
+            <div class="card-foot">
+              <span class="time">12月4日 15:00</span>
+              <div class="actions">
+                <button class="icon-btn js-like" aria-label="点赞这场赛事">♥ <span class="cnt">76</span></button>
+                <button class="icon-btn js-fav" aria-label="收藏这场赛事">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="esports">
+          <div class="card-img">
+            <span class="card-tag hot">决赛日</span>
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=80" alt="电竞赛事舞台灯光与选手比赛区域" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-meta">电竞 · 年度总决赛</div>
+            <h3>年度总决赛：夜行战队 vs 星轨战队</h3>
+            <p>两支队伍在常规赛有过三次交锋。直播间提供选手操作视角切换与赛后数据复盘。</p>
+            <div class="card-foot">
+              <span class="time">12月4日 18:30</span>
+              <div class="actions">
+                <button class="icon-btn js-like" aria-label="点赞这场赛事">♥ <span class="cnt">312</span></button>
+                <button class="icon-btn js-fav" aria-label="收藏这场赛事">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="football">
+          <div class="card-img">
+            <span class="card-tag">杯赛</span>
+            <img src="https://images.unsplash.com/photo-1518604666860-9ed391f76460?auto=format&fit=crop&w=700&q=80" alt="杯赛淘汰轮球门与球场夜灯" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-meta">足球 · 城市杯淘汰赛</div>
+            <h3>城市杯半决赛：东堤海风 vs 西南联队</h3>
+            <p>单场定胜负的杯赛节奏，常规时间战平将进入加时。直播间准备了两套解说方案应对延长赛。</p>
+            <div class="card-foot">
+              <span class="time">12月5日 20:00</span>
+              <div class="actions">
+                <button class="icon-btn js-like" aria-label="点赞这场赛事">♥ <span class="cnt">93</span></button>
+                <button class="icon-btn js-fav" aria-label="收藏这场赛事">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basketball">
+          <div class="card-img">
+            <span class="card-tag">常规赛</span>
+            <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=700&q=80" alt="篮球常规赛室内场馆的观众席视角" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <div class="card-meta">篮球 · 职业联赛常规赛</div>
+            <h3>常规赛第 12 轮：青木飞鹰 vs 云岭先锋</h3>
+            <p>两队均处轮换调整期，年轻球员出场时间增加。直播间加入新人观察视角的解说环节。</p>
+            <div class="card-foot">
+              <span class="time">12月5日 19:30</span>
+              <div class="actions">
+                <button class="icon-btn js-like" aria-label="点赞这场赛事">♥ <span class="cnt">61</span></button>
+                <button class="icon-btn js-fav" aria-label="收藏这场赛事">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 直播间特色 -->
+  <section class="section features" id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Channel Features</span>
+        <h2 id="features-title">蜘蛛体育直播小狐狸直播间四大特色</h2>
+        <p>从信号、解说、画质到互动，频道围绕观赛体验逐项打磨，让直播不只是把画面搬上屏幕。</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat">
+          <div class="ic" aria-hidden="true">⚡</div>
+          <h3>多路信号自动切换</h3>
+          <p>主备信号实时监测，出现抖动时自动接管，观众端无需手动刷新，减少关键时刻的画面中断。</p>
+        </div>
+        <div class="feat">
+          <div class="ic" aria-hidden="true">🎧</div>
+          <h3>双轨解说自由选择</h3>
+          <p>分析型与现场型解说并行，可在播放器内切换声音轨道，满足数据派与氛围派的不同偏好。</p>
+        </div>
+        <div class="feat">
+          <div class="ic" aria-hidden="true">🖼️</div>
+          <h3>自适应画质分级</h3>
+          <p>依据网络状况在 4K、1080P 与 720P 之间平滑过渡，移动端观赛同样保持稳定不卡顿。</p>
+        </div>
+        <div class="feat">
+          <div class="ic" aria-hidden="true">💬</div>
+          <h3>实时数据与互动</h3>
+          <p>比分、控球、命中率等数据与画面同步，弹幕与助威墙让观众在赛点时刻一起参与。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 直播技术 -->
+  <section class="section" id="tech" aria-labelledby="tech-title">
+    <div class="container duo">
+      <div>
+        <h2 id="tech-title">稳定、清晰与低延迟背后的直播技术</h2>
+        <p>蜘蛛体育直播小狐狸直播间将信号采集、编码分发与终端播放拆分为三段独立链路。采集端保留多个机位与线路，编码端使用自适应码率策略，分发端依托边缘节点就近送达。</p>
+        <p>当网络出现波动时，播放器优先降低码率而非中断播放，待带宽恢复后再回到高清档位。这一策略让移动网络环境下的观赛事故率显著下降。</p>
+        <ul class="duo-list">
+          <li><span class="ck">✓</span>多机位采集，主备线路并行推流，故障可秒级接管</li>
+          <li><span class="ck">✓</span>自适应码率阶梯，弱网优先保连续性而非清晰度</li>
+          <li><span class="ck">✓</span>边缘节点就近分发，降低跨地域延迟</li>
+          <li><span class="ck">✓</span>播放器低延迟缓冲策略，赛点时刻更贴近实时</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" alt="体育直播信号采集与转播设备工作场景" width="800" height="560" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于蜘蛛体育直播小狐狸直播间的常见问题</h2>
+        <p style="margin-left:auto;margin-right:auto">整理观众在观赛过程中最常问到的几个问题，帮助你更快进入直播状态。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蜘蛛体育直播小狐狸直播间需要注册才能观看吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>观看公开赛事转播不需要注册，直接进入即可。若需要收藏场次、接收开赛提醒或参与助威互动，建议创建一个免费账号，相关状态会保存在个人中心。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">直播画面卡顿时该如何处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>播放器会自动进行码率降级。若仍不顺畅，可尝试在播放设置中手动切换到 720P，或检查本地网络是否被其他应用占用。频道也会在信号异常时给出切换线路的提示。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">赛程排期多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>排期通常按周更新，遇到临时调整的焦点场次会在直播入口与本页赛事推荐中同步标注。收藏的场次若发生时间变动，会在个人中心显示变更记录。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">能否回看已经结束的比赛？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>大部分重点场次会在结束后上线精简回放与数据复盘短片，时长从数分钟到完整录像不等。回看入口与直播条目合并展示，方便按项目检索。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">解说声音可以切换吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>可以。蜘蛛体育直播小狐狸直播间对重点场次提供双轨解说，播放器设置中会显示可选音轨列表。部分场次还提供现场原声轨道，适合希望专注比赛节奏的观众。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section class="section" id="reviews" aria-labelledby="reviews-title">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="kicker">Audience Voice</span>
+        <h2 id="reviews-title">观众对小狐狸直播间的点评</h2>
+        <p style="margin-left:auto;margin-right:auto">来自观赛用户的真实反馈，涵盖画质、解说与互动体验等角度。</p>
+      </div>
+      <div class="comments">
+        <div class="comment-card">
+          <div class="avatar a1" aria-hidden="true">林</div>
+          <div class="c-body">
+            <div class="c-head"><b>林间看球</b><time>12月2日</time></div>
+            <p>篮球半决赛那场切了两路信号，画面没断过。小狐狸直播间的数据条很直观，暂停一看就知道节奏变化。</p>
+            <div class="c-foot">
+              <button class="mini-btn js-cmt-like">赞 12</button>
+              <button class="mini-btn js-copy" data-copy="蜘蛛体育直播小狐狸直播间 观众点评">复制链接</button>
+            </div>
+          </div>
+        </div>
+        <div class="comment-card">
+          <div class="avatar a2" aria-hidden="true">周</div>
+          <div class="c-body">
+            <div class="c-head"><b>周末守门员</b><time>12月1日</time></div>
+            <p>足球焦点战的现场原声轨很带感，解说声一关，仿佛坐在看台上。希望杯赛阶段能多排几场。</p>
+            <div class="c-foot">
+              <button class="mini-btn js-cmt-like">赞 8</button>
+              <button class="mini-btn js-copy" data-copy="蜘蛛体育直播小狐狸直播间 观众点评">复制链接</button>
+            </div>
+          </div>
+        </div>
+        <div class="comment-more" id="moreComments">
+          <div class="comment-card">
+            <div class="avatar a3" aria-hidden="true">陈</div>
+            <div class="c-body">
+              <div class="c-head"><b>陈教练的笔记本</b><time>11月30日</time></div>
+              <p>网球巡回赛的破发点转化率图示做得好，比单纯看比分清楚。蜘蛛体育直播小狐狸直播间在细节上确实下了功夫。</p>
+              <div class="c-foot">
+                <button class="mini-btn js-cmt-like">赞 15</button>
+                <button class="mini-btn js-copy" data-copy="蜘蛛体育直播小狐狸直播间 观众点评">复制链接</button>
+              </div>
+            </div>
+          </div>
+          <div class="comment-card">
+            <div class="avatar a1" aria-hidden="true">何</div>
+            <div class="c-body">
+              <div class="c-head"><b>何处不相逢</b><time>11月29日</time></div>
+              <p>电竞赛事切选手视角这个功能很实用，能看清操作细节。直播延迟也低，和朋友连麦看基本同步。</p>
+              <div class="c-foot">
+                <button class="mini-btn js-cmt-like">赞 21</button>
+                <button class="mini-btn js-copy" data-copy="蜘蛛体育直播小狐狸直播间 观众点评">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="more-toggle" id="moreToggle" aria-expanded="false" aria-controls="moreComments">展开更多点评</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="join-title">现在进入蜘蛛体育直播小狐狸直播间</h2>
+        <p>选择你关心的项目，收藏今天的焦点场次，开赛前小狐狸直播间会为你准备好多路信号与清晰画质，一起把赛场气氛拉满。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#matches">浏览赛事排期</a>
+          <button class="btn btn-ghost" id="shareBtn" style="cursor:pointer">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="foot-title">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo" id="foot-title"><span class="logo-mark" aria-hidden="true">狐</span>蜘蛛体育直播小狐狸直播间</div>
+        <p>专注体育赛事在线转播的内容频道，覆盖足球、篮球、网球与电竞，提供多路信号、双轨解说与实时数据互动，让观赛更专注也更热闹。</p>
+      </div>
+      <div class="foot-col">
+        <h3>直播栏目</h3>
+        <ul>
+          <li><a href="#matches">足球赛事直播</a></li>
+          <li><a href="#matches">篮球赛事直播</a></li>
+          <li><a href="#matches">网球巡回赛</a></li>
+          <li><a href="#matches">电竞赛事</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>关于频道</h3>
+        <ul>
+          <li><a href="#about">频道介绍</a></li>
+          <li><a href="#features">直播特色</a></li>
+          <li><a href="#tech">直播技术</a></li>
+          <li><a href="#reviews">观众点评</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">画质与卡顿</a></li>
+          <li><a href="#faq">赛程排期说明</a></li>
+          <li><a href="#faq">回看与提醒</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 蜘蛛体育直播小狐狸直播间 · 赛事内容仅供观赛交流</span>
+      <span><a href="#top">返回顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"蜘蛛体育直播小狐狸直播间",
+  "url":"https://www.zhizhu-sports.example.com/",
+  "description":"蜘蛛体育直播小狐狸直播间，提供足球、篮球、网球与电竞赛事在线高清直播，多路信号稳定流畅，双轨解说与实时数据互动。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"蜘蛛体育直播小狐狸直播间",
+    "description":"体育赛事在线转播内容频道，覆盖足球、篮球、网球与电竞项目。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle=document.getElementById('menuToggle');
+  var navLinks=document.getElementById('navLinks');
+  menuToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    menuToggle.classList.toggle('active',open);
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      navLinks.classList.remove('open');
+      menuToggle.classList.remove('active');
+      menuToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#matchCards .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var shown=0;
+      cards.forEach(function(card){
+        var ok=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=ok?'':'none';
+        if(ok)shown++;
+      });
+      toast('已筛选：'+chip.textContent.trim()+'，共 '+shown+' 场');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var cntEl=btn.querySelector('.cnt');
+      var n=parseInt(cntEl.textContent,10)||0;
+      if(btn.classList.toggle('liked')){
+        cntEl.textContent=n+1;
+        btn.setAttribute('aria-pressed','true');
+      }else{
+        cntEl.textContent=Math.max(0,n-1);
+        btn.setAttribute('aria-pressed','false');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.js-fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.toggle('active')){
+        btn.textContent='★ 已收藏';
+        toast('已加入收藏，开赛前会提醒你');
+      }else{
+        btn.textContent='☆ 收藏';
+        toast('已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* 评论展开 */
+  var moreToggle=document.getElementById('moreToggle');
+  var moreComments=document.getElementById('moreComments');
+  moreToggle.addEventListener('click',function(){
+    var show=moreComments.classList.toggle('show');
+    moreToggle.setAttribute('aria-expanded',show?'true':'false');
+    moreToggle.textContent=show?'收起点评':'展开更多点评';
+  });
+
+  /* 评论点赞 */
+  document.querySelectorAll('.js-cmt-like').forEach(function(btn){
+    var base=parseInt(btn.textContent.replace(/[^\d]/g,''),10)||0;
+    btn.addEventListener('click',function(){
+      if(btn.classList.toggle('on')){
+        btn.textContent='赞 '+(base+1);
+      }else{
+        btn.textContent='赞 '+base;
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.js-copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var text=btn.getAttribute('data-copy')||location.href;
+      var done=function(){toast('链接已复制，去分享给球友吧');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){fallback(text,done);});
+      }else{
+        fallback(text,done);
+      }
+    });
+  });
+  function fallback(text,done){
+    var ta=document.createElement('textarea');
+    ta.value=text;
+    ta.style.position='fixed';
+    ta.style.opacity='0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{document.execCommand('copy');done();}catch(e){toast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:'蜘蛛体育直播小狐狸直播间',text:'一起看赛事直播，多路信号与双轨解说。',url:location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      toast('可复制页面地址分享给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>460);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
